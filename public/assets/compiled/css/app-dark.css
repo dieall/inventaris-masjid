@@ -1,0 +1,38 @@
+/* Dark Theme Styles */
+[data-theme="dark"] body {
+    background-color: #1a1a1a;
+    color: #e9ecef;
+}
+
+[data-theme="dark"] #sidebar {
+    background: #2d3748;
+    color: #e9ecef;
+}
+
+[data-theme="dark"] .card {
+    background-color: #2d3748;
+    color: #e9ecef;
+}
+
+[data-theme="dark"] .card-header {
+    background-color: #4a5568;
+    border-bottom-color: #4a5568;
+}
+
+[data-theme="dark"] .form-control {
+    background-color: #4a5568;
+    border-color: #4a5568;
+    color: #e9ecef;
+}
+
+[data-theme="dark"] .table {
+    color: #e9ecef;
+}
+
+[data-theme="dark"] .table th {
+    color: #e9ecef;
+}
+
+[data-theme="dark"] .page-heading h3 {
+    color: #e9ecef;
+}
